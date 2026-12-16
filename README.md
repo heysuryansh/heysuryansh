@@ -53,7 +53,7 @@ This was the first Studio banner. I rejected it. Read what I tried, what failed 
 
 I make the design decisions and build with AI coding agents. All five are free and open source.
 
-### Client work at ValueLabs, 2020 to 2022
+### Work at ValueLabs, 2020 to 2022
 
 <table>
 <tr>
