@@ -1,6 +1,6 @@
 ## I design products, then build them.
 
-Senior Visual Designer in Bengaluru. BFA, College of Art, Delhi. M.Des in Visual Design, IIT Hyderabad.
+Product Designer and Design Engineer in Bengaluru. BFA, College of Art, Delhi. M.Des in Visual Design, IIT Hyderabad.
 
 I care about the last mile: the demo, the caption, the first frame. So I build tools that get those right.
 
@@ -30,7 +30,7 @@ Mark any point in India. Get a property buyer’s dossier: air quality, flood ex
 <a href="https://heysuryansh.github.io/studio/"><img src="https://raw.githubusercontent.com/heysuryansh/studio/main/docs/banner.png" alt="Studio: a sentence in, a checked, finished video out"></a>
 <br><br>
 <b><a href="https://github.com/heysuryansh/studio">Studio</a></b><br>
-One face for both video tools. Make a real reel in your browser, and click through the full product design, desktop and phone. <a href="https://heysuryansh.github.io/studio/">Try it now</a>.
+One face for both video tools. Make a real reel in your browser, and click through the full product design, desktop and phone. <a href="https://heysuryansh.github.io/studio/">Try it now</a> · <a href="https://heysuryansh.github.io/studio/#/play/Main">Read the case study</a>.
 </td>
 </tr>
 </table>
