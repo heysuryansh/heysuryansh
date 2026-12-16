@@ -54,4 +54,4 @@ I make the design decisions and build with AI coding agents. All five are free a
 **Build** · React, design to front-end, Figma  
 **AI** · Building with coding agents, agent skills for Claude Code
 
-[Portfolio on Behance](https://www.behance.net/SuryanshSrivastava) · [Writing on Medium](https://medium.com/@heysuryansh) · [Email](mailto:heysuryansh@gmail.com)
+[Portfolio site](https://heysuryansh.vercel.app) · [Portfolio on Behance](https://www.behance.net/SuryanshSrivastava) · [LinkedIn](https://www.linkedin.com/in/suryansh-srivastava) · [Writing on Medium](https://medium.com/@heysuryansh) · [Email](mailto:heysuryansh@gmail.com)
