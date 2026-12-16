@@ -2,7 +2,7 @@
 
 BFA, College of Art, Delhi. M.Des in Visual Design, IIT Hyderabad.
 
-I care about the last mile: the demo, the caption, the first frame. So I build tools that get those right.
+I care about the last mile, where a tool has to hand you something finished: a demo, a reel, a dossier, a valuation. So I design and build tools that get there.
 
 <table>
 <tr>
@@ -38,9 +38,14 @@ One face for both video tools. Make a real reel in your browser, and click throu
 <a href="https://github.com/heysuryansh/valuater"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heysuryansh/valuater/main/docs/banner-dark.png?v=1"><img src="https://raw.githubusercontent.com/heysuryansh/valuater/main/docs/banner.png?v=1" alt="Valuater: point, capture, know its value"></picture></a>
 <br><br>
 <b><a href="https://github.com/heysuryansh/valuater">Valuater</a></b><br>
-Point your camera at a collectible, an artwork or any product and get what it is, what it is worth and how its price has moved. <a href="https://heysuryansh.github.io/valuater/">Try it now</a>.
+Point your camera at a collectible, an artwork or any product and get what it is, what it is worth and how its price has moved. <a href="https://heysuryansh.github.io/valuater/">Try it now</a> · <a href="https://github.com/heysuryansh/valuater#design-decisions">Read the design decisions</a>.
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://github.com/heysuryansh/heysuryansh/blob/main/PROCESS.md"><img src="https://raw.githubusercontent.com/heysuryansh/studio/5cce0641e4303e33cb7549250e60aeccbce7744d/docs/banner.png" alt="The first Studio banner, which I rejected"></a>
+<br><br>
+<b><a href="https://github.com/heysuryansh/heysuryansh/blob/main/PROCESS.md">How these got here</a></b><br>
+This was the first Studio banner. I rejected it. Read what I tried, what failed and what changed: five tries at one banner, a grey that could not be read, a scanner that called a poster an original. Every item links to its commit.
+</td>
 </tr>
 </table>
 
