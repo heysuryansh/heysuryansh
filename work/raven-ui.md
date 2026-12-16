@@ -12,6 +12,8 @@ Raven builds AI tools for process plants. Four products were in use: incident re
 
 In most software that is a polish problem. Here it is a reading problem. A shift supervisor scanning a queue of near misses should not have to relearn what amber means in the next tool. AI coding agents writing new screens also had nothing consistent to copy.
 
+<img src="../assets/work/raven-ui-before.jpg" alt="Before: the same submit button drawn four ways and the same finished status in four greens" width="100%">
+
 ## Decisions
 
 **Three tiers of tokens.** Lock what affects safety, free what affects identity.
@@ -23,6 +25,8 @@ In most software that is a polish problem. Here it is a reading problem. A shift
 | Free | Primary colour, illustration, feature screens | The product team |
 
 The cost is real. Teams lose the freedom to tune status colours to their palette. A warm theme like copper sits close to the warning amber, so it needs its own contrast check. I accepted that, because the alternative was a status that means one thing in one tool and something else in the next.
+
+<img src="../assets/work/raven-ui-tiers.jpg" alt="Three tiers across four themes: the button colour is free, the search field is guided, the status chip is locked" width="100%">
 
 **Five status families, not twelve colours.** The obvious option was one colour for each of the twelve workflow states. It looks complete in a spec and fails on a real queue, because nobody holds twelve colours in their head. I grouped states by what they ask of the reader and gave colour to the group.
 
@@ -36,7 +40,11 @@ The cost is real. Teams lose the freedom to tune status colours to their palette
 
 Every chip has a dot and a sentence-case label, so colour is never the only signal. The chip is never themed: it is the same in purple Incident Reporting and in copper Energy.
 
+<img src="../assets/work/raven-ui-status.jpg" alt="The reports queue with status chips, and all twelve workflow states grouped into five families" width="100%">
+
 **A visual language with depth.** I tested three routes on the same button and status chip. Flat and quiet turned the four products into one screen with a hue swap, so teams would add their own touches and drift again. Outlined, high contrast risked fading on bright tablets, and uppercase status read as alarm when nothing was wrong. I chose the third: a brand-tinted shadow, gloss and a soft rim over the product colour. On a bright tablet at arm's length, often used with gloves, a flat button read as a label. The rim and shadow give the target an edge.
+
+<img src="../assets/work/raven-ui-routes.jpg" alt="Three visual routes on the same button and chip: flat, outlined, and the chosen layered depth" width="100%">
 
 **No heavy type.** Source Sans 3 at 400, 500 and 600 only. Safety screens are dense, and heavy labels everywhere turn a table into shouting. Hierarchy comes from size, spacing and colour. Tabular figures keep IDs aligned.
 

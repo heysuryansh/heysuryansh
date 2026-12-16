@@ -18,6 +18,10 @@ In a safety setting, a chatbot that answers confidently but cannot show its sour
 
 The trade-off is width. The answer column is narrower than a plain chat. For short procedural answers that was worth it. Long explanations wrap more, which I accepted.
 
+<img src="../assets/work/raven-copilot-evidence.jpg" alt="Citation pills after each claim, the source card with its quote, and the four behaviour rules" width="100%">
+
+<img src="../assets/work/raven-copilot-citation.jpg" alt="A citation pill opens the procedure at page 4 with the quoted line highlighted" width="100%">
+
 **Four rules the answer design follows.**
 
 | Rule | What it means on screen |
@@ -32,6 +36,8 @@ The trade-off is width. The answer column is narrower than a plain chat. For sho
 - **Searching.** The copilot names the documents it is reading, so people see the scope of an answer before the answer.
 - **Not found.** "I don't know" is an answer. A wrong torque value is worse than none, so the copilot does not guess and points to the best person to ask.
 - **Feedback.** Two words, not a five-star scale. "Needs a fix" opens a one-line note that goes to the owner of the source document, and the answer stays flagged until they review it.
+
+<img src="../assets/work/raven-copilot-states.jpg" alt="Three designed states: searching, not found, and feedback" width="100%">
 
 **Deep blue for calm, amber only for caution.** The copilot shares Raven UI's type, spacing and components. Its own identity is one primary blue, `#01579B`, plus three tints with one job each: evidence, caution and quotation.
 
