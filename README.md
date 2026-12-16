@@ -1,6 +1,6 @@
-## I design products, then build them.
+<img src="https://raw.githubusercontent.com/heysuryansh/heysuryansh/main/assets/hero.png" alt="Suryansh Srivastava, Product Designer and Design Engineer in Bengaluru. I design products, then build them." width="100%">
 
-Product Designer and Design Engineer in Bengaluru. BFA, College of Art, Delhi. M.Des in Visual Design, IIT Hyderabad.
+BFA, College of Art, Delhi. M.Des in Visual Design, IIT Hyderabad.
 
 I care about the last mile: the demo, the caption, the first frame. So I build tools that get those right.
 
