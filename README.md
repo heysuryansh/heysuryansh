@@ -20,14 +20,21 @@ Say what you want. Get a finished reel with voice-over, captions and motion, in 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-<a href="https://github.com/heysuryansh/bhumicheck"><img src="https://raw.githubusercontent.com/heysuryansh/bhumicheck/main/docs/banner.png" alt="BhūmiCheck: mark any point in India, get the property buyer’s dossier" width="49%" align="left"></a>
+<td width="50%" valign="top">
+<a href="https://github.com/heysuryansh/bhumicheck"><img src="https://raw.githubusercontent.com/heysuryansh/bhumicheck/main/docs/banner.png" alt="BhūmiCheck: mark any point in India, get the property buyer’s dossier"></a>
+<br><br>
 <b><a href="https://github.com/heysuryansh/bhumicheck">BhūmiCheck</a></b><br>
 Mark any point in India. Get a property buyer’s dossier: air quality, flood exposure, nearby amenities, master-plan sheets, the right RERA portal and a document checklist. Official and open data only, with every inferred signal labelled as one.
+</td>
+<td width="50%" valign="top">
+<a href="https://heysuryansh.github.io/studio/"><img src="https://raw.githubusercontent.com/heysuryansh/studio/main/docs/banner.png" alt="Studio: a sentence in, a checked, finished video out"></a>
+<br><br>
+<b><a href="https://github.com/heysuryansh/studio">Studio</a></b><br>
+One face for both video tools. Make a real reel in your browser, and click through the full product design, desktop and phone. <a href="https://heysuryansh.github.io/studio/">Try it now</a>.
 </td>
 </tr>
 </table>
 
-I make the design decisions and build with AI coding agents. All three are free and open source.
+I make the design decisions and build with AI coding agents. All four are free and open source.
 
 [Portfolio on Behance](https://www.behance.net/SuryanshSrivastava) · [Writing on Medium](https://medium.com/@heysuryansh) · [Email](mailto:heysuryansh@gmail.com)
