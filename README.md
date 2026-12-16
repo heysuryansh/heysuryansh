@@ -7,13 +7,13 @@ I care about the last mile: the demo, the caption, the first frame. So I build t
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/heysuryansh/product-studio"><img src="https://raw.githubusercontent.com/heysuryansh/product-studio/main/examples/social-preview.png" alt="Product Studio: describe it, get the demo"></a>
+<a href="https://github.com/heysuryansh/product-studio"><img src="https://raw.githubusercontent.com/heysuryansh/product-studio/main/examples/social-preview.png?v=3" alt="Product Studio: describe it, get the demo"></a>
 <br><br>
 <b><a href="https://github.com/heysuryansh/product-studio">Product Studio</a></b><br>
 Describe a workflow in your product. Get back a narrated demo video, a help article, a slide deck, a GIF and a thumbnail, all from one recording of the real product.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/heysuryansh/reel-maker"><img src="https://raw.githubusercontent.com/heysuryansh/reel-maker/main/examples/banner.png" alt="Reel Maker: say what you want, get a finished reel"></a>
+<a href="https://github.com/heysuryansh/reel-maker"><img src="https://raw.githubusercontent.com/heysuryansh/reel-maker/main/examples/banner.png?v=3" alt="Reel Maker: say what you want, get a finished reel"></a>
 <br><br>
 <b><a href="https://github.com/heysuryansh/reel-maker">Reel Maker</a></b><br>
 Say what you want. Get a finished reel with voice-over, captions and motion, in English, Hindi and four more Indian languages. Nothing paid.
@@ -21,13 +21,13 @@ Say what you want. Get a finished reel with voice-over, captions and motion, in 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/heysuryansh/bhumicheck"><img src="https://raw.githubusercontent.com/heysuryansh/bhumicheck/main/docs/banner.png" alt="BhūmiCheck: mark any point in India, get the property buyer’s dossier"></a>
+<a href="https://github.com/heysuryansh/bhumicheck"><img src="https://raw.githubusercontent.com/heysuryansh/bhumicheck/main/docs/banner.png?v=3" alt="BhūmiCheck: mark any point in India, get the property buyer’s dossier"></a>
 <br><br>
 <b><a href="https://github.com/heysuryansh/bhumicheck">BhūmiCheck</a></b><br>
 Mark any point in India. Get a property buyer’s dossier: air quality, flood exposure, nearby amenities, master-plan sheets, the right RERA portal and a document checklist. Official and open data only, with every inferred signal labelled as one.
 </td>
 <td width="50%" valign="top">
-<a href="https://heysuryansh.github.io/studio/"><img src="https://raw.githubusercontent.com/heysuryansh/studio/main/docs/banner.png" alt="Studio: a sentence in, a checked, finished video out"></a>
+<a href="https://heysuryansh.github.io/studio/"><img src="https://raw.githubusercontent.com/heysuryansh/studio/main/docs/banner.png?v=3" alt="Studio: a sentence in, a checked, finished video out"></a>
 <br><br>
 <b><a href="https://github.com/heysuryansh/studio">Studio</a></b><br>
 One face for both video tools. Make a real reel in your browser, and click through the full product design, desktop and phone. <a href="https://heysuryansh.github.io/studio/">Try it now</a> · <a href="https://heysuryansh.github.io/studio/#/play/Main">Read the case study</a>.
