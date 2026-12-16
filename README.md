@@ -57,28 +57,36 @@ I make the design decisions and build with AI coding agents. All five are free a
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/raven-ui.md"><img src="https://heysuryansh.vercel.app/media/raven-ui-cover.png" width="100%" alt="Raven UI: one screen layout in four product themes"></a>
 <br><br>
 <b><a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/raven-ui.md">Raven UI</a></b><br>
 One visual language for four safety products. Three token tiers, five status families in place of twelve colours, and documentation that AI coding agents read through an MCP server. Solo. <a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/raven-ui.md">Read the case study</a>.
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/near-miss-reporting.md"><img src="https://heysuryansh.vercel.app/media/near-miss-reporting-cover.png" width="100%" alt="Near-miss reporting: a desk form and a phone chat filling the same report"></a>
 <br><br>
 <b><a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/near-miss-reporting.md">Near-miss reporting</a></b><br>
 A safety reporting flow for plant floors. Talk it through on the phone or file it at the desk, one report either way. Design and React front-end. <a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/near-miss-reporting.md">Read the case study</a>.
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/raven-copilot.md"><img src="https://heysuryansh.vercel.app/media/raven-copilot-cover.png" width="100%" alt="Raven Copilot: an answer with citations beside its source page"></a>
 <br><br>
 <b><a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/raven-copilot.md">Raven Copilot</a></b><br>
 An AI assistant that answers from a plant’s own documents, with the page beside every claim and an honest “not found”. Design and React front-end. <a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/raven-copilot.md">Read the case study</a>.
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/raven-notifications.md"><img src="https://www.raven.dev/how_it_works_1.png" width="100%" alt="Raven notification platform: the Connect your provider screen"></a>
+<br><br>
+<b><a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/raven-notifications.md">Raven notification platform</a></b><br>
+Raven’s earlier product, 2022 to 2023: one API to send and track transactional messages across SMS, email, push, WhatsApp and more. Product designer on the team. <a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/raven-notifications.md">Read the case study</a>.
+</td>
 </tr>
 </table>
 
-<sub>AI products for manufacturing. Client names, plants and data are mock.</sub>
+<sub>The first three are AI products for manufacturing, 2026, shown with mock client names, plants and data. The fourth image is from raven.dev.</sub>
 
 ### Work at ValueLabs, 2020 to 2022
 
