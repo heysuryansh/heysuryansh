@@ -35,6 +35,14 @@ One face for both video tools. Make a real reel in your browser, and click throu
 </tr>
 </table>
 
+**4** open-source tools · **25** designed screens in Studio · **6** voice-over languages in Reel Maker · **5** releases of Product Studio
+
 I make the design decisions and build with AI coding agents. All four are free and open source.
+
+### What I work with
+
+**Design** · Product design, design systems, visual design, motion  
+**Build** · React, design to front-end, Figma  
+**AI** · Building with coding agents, agent skills for Claude Code
 
 [Portfolio on Behance](https://www.behance.net/SuryanshSrivastava) · [Writing on Medium](https://medium.com/@heysuryansh) · [Email](mailto:heysuryansh@gmail.com)
