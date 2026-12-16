@@ -78,7 +78,7 @@ A safety reporting flow for plant floors. Talk it through on the phone or file i
 An AI assistant that answers from a plant’s own documents, with the page beside every claim and an honest “not found”. Design and React front-end. <a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/raven-copilot.md">Read the case study</a>.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/raven-notifications.md"><img src="https://www.raven.dev/how_it_works_1.png" width="100%" alt="Raven notification platform: the Connect your provider screen"></a>
+<a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/raven-notifications.md"><img src="https://raw.githubusercontent.com/heysuryansh/heysuryansh/main/assets/raven-notifications-cover.png" width="100%" alt="Raven notification platform: one API for every message a product sends"></a>
 <br><br>
 <b><a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/raven-notifications.md">Raven notification platform</a></b><br>
 Raven’s earlier product, 2022 to 2023: one API to send and track transactional messages across SMS, email, push, WhatsApp and more. Product designer on the team. <a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/raven-notifications.md">Read the case study</a>.
@@ -86,7 +86,7 @@ Raven’s earlier product, 2022 to 2023: one API to send and track transactional
 </tr>
 </table>
 
-<sub>The first three are AI products for manufacturing, 2026, shown with mock client names, plants and data. The fourth image is from raven.dev.</sub>
+<sub>The first three are AI products for manufacturing, 2026, shown with mock client names, plants and data. The fourth cover is redrawn from the public raven.dev site.</sub>
 
 ### Work at ValueLabs, 2020 to 2022
 
