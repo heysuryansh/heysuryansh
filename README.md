@@ -13,7 +13,7 @@ I care about the last mile: the demo, the caption, the first frame. So I build t
 Describe a workflow in your product. Get back a narrated demo video, a help article, a slide deck, a GIF and a thumbnail, all from one recording of the real product.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/heysuryansh/reel-maker"><img src="https://raw.githubusercontent.com/heysuryansh/reel-maker/main/examples/more-stars-cover.jpg" alt="A reel cover made by Reel Maker" height="300"> <img src="https://raw.githubusercontent.com/heysuryansh/reel-maker/main/examples/slow-down-cover.jpg" alt="A reel cover made by Reel Maker" height="300"></a>
+<a href="https://github.com/heysuryansh/reel-maker"><img src="https://raw.githubusercontent.com/heysuryansh/reel-maker/main/examples/more-stars-cover.jpg" alt="A reel cover made by Reel Maker" height="300"> <img src="https://raw.githubusercontent.com/heysuryansh/reel-maker/main/examples/three-views-cover.jpg" alt="A reel cover made by Reel Maker" height="300"></a>
 <br><br>
 <b><a href="https://github.com/heysuryansh/reel-maker">Reel Maker</a></b><br>
 Say what you want. Get a finished reel with voice-over, captions and motion, in English, Hindi and four more Indian languages. Nothing paid.
