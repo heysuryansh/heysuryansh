@@ -64,7 +64,7 @@ I make the design decisions and build with AI coding agents. All five are free a
 A developer portal and design system for InfoTrax Systems, built on interviews with the people who would use it. Senior Visual Designer on a team of five. Two Gold and one Silver at the MUSE Creative Awards 2021, four Indigo Design Awards 2022. <a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/flexcloud.md">Read the case study</a>.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/design-inspire.md"><img src="https://indigoawards.s3.amazonaws.com/cache/cover/7034/image/2f48f882331c88cb44bc5d7e93d19b46.png" alt="Design Inspire cover: a gold DI mark on black"></a>
+<a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/design-inspire.md"><img src="https://museaward.com/upload/entry/thumb/1611497310_thumb_118458.jpg" width="100%" alt="Design Inspire mark in gold on black"></a>
 <br><br>
 <b><a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/design-inspire.md">Design Inspire</a></b><br>
 Identity, website and virtual event for a design talk series, made by the User Experience Group at ValueLabs. Four Gold at the MUSE Creative Awards 2021, seven Indigo Design Awards 2021. <a href="https://github.com/heysuryansh/heysuryansh/blob/main/work/design-inspire.md">Read the case study</a>.
