@@ -33,11 +33,20 @@ Mark any point in India. Get a property buyer’s dossier: air quality, flood ex
 One face for both video tools. Make a real reel in your browser, and click through the full product design, desktop and phone. <a href="https://heysuryansh.github.io/studio/">Try it now</a> · <a href="https://heysuryansh.github.io/studio/#/play/Main">Read the case study</a>.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/heysuryansh/valuater"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heysuryansh/valuater/main/docs/banner-dark.png?v=1"><img src="https://raw.githubusercontent.com/heysuryansh/valuater/main/docs/banner.png?v=1" alt="Valuater: point, capture, know its value"></picture></a>
+<br><br>
+<b><a href="https://github.com/heysuryansh/valuater">Valuater</a></b><br>
+Point your camera at a collectible, an artwork or any product and get what it is, what it is worth and how its price has moved. <a href="https://heysuryansh.github.io/valuater/">Try it now</a>.
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
-**4** open-source tools · **23** designed screens in Studio · **6** voice-over languages in Reel Maker · **5** releases of Product Studio
+**5** open-source tools · **23** designed screens in Studio · **6** voice-over languages in Reel Maker · **5** releases of Product Studio
 
-I make the design decisions and build with AI coding agents. All four are free and open source.
+I make the design decisions and build with AI coding agents. All five are free and open source.
 
 ### What I work with
 
