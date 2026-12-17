@@ -55,6 +55,8 @@ I make the design decisions and build with AI coding agents. All five are free a
 
 ### Work at Raven
 
+<a href="https://github.com/suryansh-raven-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heysuryansh/heysuryansh/main/assets/work-activity-dark.svg"><img src="https://raw.githubusercontent.com/heysuryansh/heysuryansh/main/assets/work-activity.svg" alt="Contribution graph of my Raven work account, suryansh-raven-dev: contributions in the last year, mostly to private repositories" width="100%"></picture></a>
+
 <table>
 <tr>
 <td width="50%" valign="top">

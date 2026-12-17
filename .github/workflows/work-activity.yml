@@ -1,0 +1,30 @@
+name: Work activity chart
+
+# Redraws the contribution chart of the Raven work account once a day.
+on:
+  schedule:
+    - cron: '23 1 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/work-activity.mjs
+      - .github/workflows/work-activity.yml
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/work-activity.mjs suryansh-raven-dev
+      - name: Commit if the chart changed
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: Refresh work activity chart
+          file_pattern: assets/work-activity.svg assets/work-activity-dark.svg
