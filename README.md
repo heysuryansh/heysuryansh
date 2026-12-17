@@ -43,8 +43,8 @@ Point your camera at a collectible, an artwork or any product and get what it is
 <td width="50%" valign="top">
 <a href="https://github.com/heysuryansh/heysuryansh/blob/main/PROCESS.md"><img src="https://raw.githubusercontent.com/heysuryansh/studio/5cce0641e4303e33cb7549250e60aeccbce7744d/docs/banner.png" alt="The first Studio banner, which I rejected"></a>
 <br><br>
-<b><a href="https://github.com/heysuryansh/heysuryansh/blob/main/PROCESS.md">How these got here</a></b><br>
-This was the first Studio banner. I rejected it. Read what I tried, what failed and what changed: five tries at one banner, a grey that could not be read, a scanner that called a poster an original. Every item links to its commit.
+<b><a href="https://github.com/heysuryansh/heysuryansh/blob/main/PROCESS.md">How I decide</a></b><br>
+This was the first Studio banner. I rejected it. Five decisions like that one, each with what I assumed, what the evidence said, what I chose and what it cost. Every claim links to its commit.
 </td>
 </tr>
 </table>
