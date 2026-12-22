@@ -14,7 +14,7 @@ BFA, College of Art, Delhi University · M.Des in Visual Design, IIT Hyderabad.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://heysuryansh.vercel.app/work/raven-design-system"><img src="https://heysuryansh.vercel.app/media/raven-ui-cover.png" width="100%" alt="Raven Design System, one visual language across four safety products"></a>
+<a href="https://heysuryansh.vercel.app/work/raven-design-system"><img src="https://heysuryansh.vercel.app/media/raven-ui-cover.png" width="100%" alt="Raven Design System, one visual language across four Raven products"></a>
 <br><br>
 <b><a href="https://heysuryansh.vercel.app/work/raven-design-system">Raven Design System</a></b><br>
 A shared visual language and React component system used across four products, built for AI agents as much as for people. Three token tiers, 87 components, five status colour families in place of twelve, and an MCP server agents read before they write code.
@@ -72,7 +72,7 @@ I also design and build small products that make complex work easier to finish.
 
 **Visual design** · Typography, colour, composition, art direction and motion  
 **Systems** · Design tokens, component libraries, documentation for people and AI agents, and accessibility  
-**Build** · React, MUI, Storybook, Chromatic, MCP servers and AI-assisted development
+**Build** · React, MUI, Storybook, Playwright, MCP servers and AI-assisted development
 
 I care about the last mile: the point where a visual decision becomes a reliable, finished interface.
 
