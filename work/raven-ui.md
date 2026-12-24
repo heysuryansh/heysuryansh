@@ -1,14 +1,14 @@
-# Raven UI
+# Raven Design System
 
-A design system for four safety products at Raven, 2026. I did it solo: visual direction, tokens, React components and documentation.
+A design system for four Raven products, 2026, earlier called Raven UI. I did it solo: visual direction, tokens, React components and documentation.
 
-<a href="https://heysuryansh.vercel.app/work/raven-ui.html"><img src="https://heysuryansh.vercel.app/media/raven-ui-cover.png" alt="Raven UI cover: one screen layout shown in four product themes" width="100%"></a>
+<a href="https://heysuryansh.vercel.app/work/raven-design-system"><img src="https://heysuryansh.vercel.app/media/raven-ui-cover.png" alt="Raven Design System cover: one screen layout shown in four product themes" width="100%"></a>
 
-<sub>Client names, plants and data are mock. The full case study, with the screens in motion, is on <a href="https://heysuryansh.vercel.app/work/raven-ui.html">my portfolio site</a>.</sub>
+<sub>Client names, plants and data are mock. The full case study, with the screens in motion, is on <a href="https://heysuryansh.vercel.app/work/raven-design-system">my portfolio site</a>.</sub>
 
 ## The problem
 
-Raven builds AI tools for process plants. Four products were in use: incident reporting, Raven Copilot, energy and isolation planning. Each had been built quickly around its own users. When I looked across them, the same action was drawn four ways and the same status meant four different colours.
+Raven builds AI tools for process plants. Four products were in use: near-miss reporting (NMMS), Raven Copilot, ESS and the P&ID tool. Each had been built quickly around its own users. When I looked across them, the same action was drawn four ways and the same status meant four different colours.
 
 In most software that is a polish problem. Here it is a reading problem. A shift supervisor scanning a queue of near misses should not have to relearn what amber means in the next tool. AI coding agents writing new screens also had nothing consistent to copy.
 
@@ -38,7 +38,7 @@ The cost is real. Teams lose the freedom to tune status colours to their palette
 | Decision | Approved, Classified |
 | Terminal | Closed, Rejected, Archived |
 
-Every chip has a dot and a sentence-case label, so colour is never the only signal. The chip is never themed: it is the same in purple Incident Reporting and in copper Energy.
+Every chip has a dot and a sentence-case label, so colour is never the only signal. The chip is never themed: it is the same in purple NMMS and in copper ESS.
 
 <img src="../assets/work/raven-ui-status.jpg" alt="The reports queue with status chips, and all twelve workflow states grouped into five families" width="100%">
 
@@ -50,7 +50,7 @@ Every chip has a dot and a sentence-case label, so colour is never the only sign
 
 **One colour in, a whole theme out.** A product team supplies one base colour. The pressed state, tints, focus ring and tinted shadow are derived from it by rule. Icons share one construction: a 24 px grid, a 1.5 px stroke with round ends, no fills.
 
-**Documentation as an interface, for people and for AI agents.** New screens at Raven are increasingly written with AI-assisted development. If the agent guesses, the system starts drifting again. Every component lives in Storybook with props, states and do and don't notes, published through Chromatic. An MCP server points agents at that Storybook before they write code, and a written skill carries the three tiers.
+**Documentation as an interface, for people and for AI agents.** New screens at Raven are increasingly written with AI-assisted development. If the agent guesses, the system starts drifting again. Every component lives in Storybook with props, states and do and don't notes, on a hosted docs site, and Playwright screenshot checks catch visual changes. An MCP server points agents at that Storybook before they write code, and three skills, Build, Check and Present, carry the three tiers.
 
 ## Outcome
 
@@ -71,9 +71,9 @@ Next: usage analytics in the library, a contrast pass on the lighter warning ton
 
 ## Built with
 
-React, TypeScript, MUI, Storybook, Chromatic, an MCP server.
+React, TypeScript, MUI, Storybook, Playwright, an MCP server.
 
 ## See the work
 
-- [Full case study on my portfolio site](https://heysuryansh.vercel.app/work/raven-ui.html)
+- [Full case study on my portfolio site](https://heysuryansh.vercel.app/work/raven-design-system)
 - Built on this system: [Near-miss reporting](near-miss-reporting.md) · [Raven Copilot](raven-copilot.md)
